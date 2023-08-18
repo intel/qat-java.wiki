@@ -1,5 +1,5 @@
 
-## Example, using Qat-Java
+## Example
 
  1. Create a directory for your example project:
 
