@@ -20,5 +20,5 @@ Qat-Java releases are done both in github and Maven.
 The release version has three parts: major.minor.patch. All new features and improvements initially go into minor versions. When minor versions become stable, a major version is created.
 
 ### Contributing to Qat-Java
-You are welcome to send pull requests to contribute to Qat-Java code base! Check our [contribution guide]() for guideline.
+You are welcome to send pull requests to contribute to Qat-Java code base! Check our [contribution guide](https://github.com/intel/qat-java/blob/main/CONTRIBUTING.md) for guideline.
  
