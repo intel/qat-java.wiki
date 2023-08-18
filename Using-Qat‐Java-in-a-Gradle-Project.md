@@ -18,7 +18,7 @@ Below is an example on how to use Qat-Java in a gradle project.
 
  2. Create `ByteArrayExample.java`:
 
-    Inside the `src/main/java/com/example` directory, create a file named `CompressByteArray.java` with the following content.
+    Inside the `src/main/java/com/example` directory, create a file named `ByteArrayExample.java` with the following content.
 	```
 	package com.example;
 
