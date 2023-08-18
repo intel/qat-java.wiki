@@ -1,5 +1,5 @@
 
-## Using Qat-Java from Java
+## Example, using Qat-Java
 
  1. Create a directory for your example project:
 
