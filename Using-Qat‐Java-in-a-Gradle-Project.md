@@ -1,6 +1,5 @@
 
 ## Using Qat-Java in a Gradle Project
-Below is an example on how to use Qat-Java in a gradle project.
 
  1. Create a directory structure for your project:
 
