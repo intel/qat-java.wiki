@@ -8,6 +8,9 @@ Qat-Java library provides accelerated compression and decompression using IntelÂ
  - Supports compression based on Java byte arrays and byte buffers.
  - Supports output stream filter for compressing data and input stream filter for decompressing data.
 
+### Java Docs
+The Java docs for the project is available at [javadoc.io](https://javadoc.io/doc/com.intel.qat/qat-java).
+
 ### Limitations
  - The current version, v1.0.0, is not thread safe.
 
